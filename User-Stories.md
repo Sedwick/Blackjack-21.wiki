@@ -35,3 +35,8 @@ Conversation: Allow the user to double their previous bet and take 1 card, then 
 **Card 9:** As a player, I would like to be able to split so that I can increase my odds of winning.
 
 Conversation: If the user has two cards of the same value, allow the user to "split" their hand to two hands and double their bet by giving each hand the amount of the bet made at the start. 
+
+**Card 10:** As a user, I want to be able to enter the amount of money I want to bet so that I can possibly win and double my bet.
+
+Conversation: This could be a user entry and should check the amount entered against the money counter the user has to begin with. This should subtract from the counter if the player loses.
+
