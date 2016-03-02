@@ -1,4 +1,4 @@
-Welcome to the Blackjack-21 wiki!
+# Welcome to the Blackjack-21 wiki!
 
 ###Group Members:
 * Devin Foulger
